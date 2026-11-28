@@ -1,0 +1,7 @@
+# Versions tested on Python 3.14 (Windows 11), 28 Nov 2026.
+# On Google Colab, skip this file: the preinstalled libraries are enough.
+pandas==3.1.1
+numpy==2.5.5
+matplotlib==3.11.2
+scikit-learn==1.9.1
+jupyter==1.1.1
